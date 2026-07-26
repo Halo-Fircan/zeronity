@@ -1,0 +1,9 @@
+.env
+__pycache__/
+*.pyc
+notebooks/.ipynb_checkpoints/
+dataset/
+dataset_final/
+dataset_food_final/
+dataset_merged_raw/
+dataset_food_merged_raw/
